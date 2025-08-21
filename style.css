@@ -1,0 +1,525 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: black;
+    color: white;
+}
+
+/* img {
+    max-width: 100%;
+    height: auto;
+} */
+
+.header {
+    width: 100%;
+    height: 100vh;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url(image.jpg);
+    background-size: cover;
+    background-position: center;
+    padding: 10px 5%;
+    position: relative;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 0;
+}
+
+nav svg {
+    width: 150px;
+    fill: red;
+    cursor: pointer;
+}
+
+nav button {
+    border: 0;
+    outline: 0;
+    background: #db0001;
+    color: #fff;
+    font-weight: 600;
+    padding: 7px 20px;
+    font-size: 12px;
+    border-radius: 4px;
+    margin-left: 10px;
+    cursor: pointer;
+}
+
+.language-btn {
+    display: inline-flex;
+    gap: 10px;
+    align-items: center;
+    border: 1px solid white;
+    padding: 7px 10px;
+    background: transparent;
+}
+
+.header-content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    margin-top: 100px;
+}
+
+.header-content h1 {
+    font-size: 60px;
+    line-height: 70px;
+    font-weight: 600;
+    max-width: 650px;
+}
+
+.header-content h3 {
+    font-weight: 400;
+    margin-bottom: 20px;
+}
+
+.email-signup {
+    border-radius: 4px;
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;    
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    margin-top: 30px;
+}
+
+.email-signup input {
+    flex: 1;
+    max-width: 600px;
+    border: 1px solid white;
+    outline: 0;
+    font-size: 16px;
+    font-weight: 600;
+    padding: 15px 30px;
+    border-radius: 4px;
+    background: transparent;
+    color: white;
+}
+
+.email-signup button {
+    background: #db0001;
+    border-radius: 5px;
+    border: 0;
+    outline: 0;
+    color: white;
+    font-weight: 600;
+    font-size: 20px;
+    cursor: pointer;
+    padding: 14px 5px;
+    transition: transform 1s;
+}
+ button a{
+    text-decoration: none;
+    color: #fff;
+}
+.email-signup button .fa {
+    font-size: 20px;
+    margin-left: 10px;
+}
+
+.email-signup button:hover {
+    background: red;
+    transform: translateY(-2px);
+}
+
+.round-border {
+    margin-top: 80px;
+    width: 100%;
+    position: absolute;
+}
+
+.gradient-border {
+    position: absolute;
+    width: 100%;
+    height: 100px;
+    bottom: 7px;
+    background: linear-gradient(to right, rgba(33, 13, 22, 1) 16%, rgba(184, 40, 105, 1), rgba(229, 9, 20, 1), rgba(184, 40, 105, 1), rgba(33, 13, 22, 1) 84%);
+    border-top-left-radius: 92% 60%;
+    border-top-right-radius: 92% 60%;
+    border-bottom: none;
+}
+
+.blur-round {
+    position: absolute;
+    bottom: 0;
+    color: white;
+    width: 100%;
+    height: 100px;
+    background: radial-gradient(50% 500% at 50% -420%, rgba(64, 97, 231, 0.4) 80%, rgba(0, 0, 0, 0.1) 100%), rgb(6, 6, 6);
+    z-index: 5;
+    border-top-left-radius: 92% 60%;
+    border-top-right-radius: 92% 60%;
+    border-bottom: none;
+}
+
+.trending-contents {
+    padding-left:8%;
+    padding-right: 8%;
+    padding-top: 20px;
+    width: 100%;
+
+}
+
+.trending-contents h2 {
+    color: white;
+    font-size: 22px;
+    font-weight: bolder;
+    margin-top: 80px;
+}
+
+.popular-items-trending {
+    width: 100%;
+    padding-top: 20px;
+    gap: 20px;
+    display: flex;
+    overflow: hidden;
+    margin-top: 50px;
+    cursor: pointer;
+    justify-content: space-between;
+}
+
+.im1 img {
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.im1 :hover {
+    transform: scale(1.1);
+    z-index: 2;
+}
+
+.im2 img {
+    border-radius: 10px;
+    transition: 0.5s;
+}
+
+.im2 img:hover {
+    transform: scale(1.1);
+    z-index: 2;
+}
+
+.im3 img {
+    border-radius: 10px;
+    transition: 0.5s;
+}
+
+.im3 img:hover {
+    transform: scale(1.1);
+    z-index: 2;
+}
+
+.im4 img {
+    border-radius: 10px;
+    transition: 0.5s;
+}
+
+.im4 img:hover {
+    transform: scale(1.1);
+    z-index: 2;
+}
+
+.im5 img {
+    border-radius: 10px;
+    transition: 0.5s;
+
+}
+
+.im5 img:hover {
+    transform: scale(1.1);
+    z-index: 2;
+}
+.im6 img {
+    border-radius: 10px;
+    transition: 0.5s;
+
+}
+
+.im6 img:hover {
+    transform: scale(1.1);
+    z-index: 2;
+}
+
+.more-reasons-to-join {
+    padding: 10px 8%;
+    width: 100%;
+}
+
+.more-reasons-to-join h2 {
+    color: white;
+    font-size: 22px;
+    font-weight: bolder;
+    margin-top: 80px;
+}
+
+.reason-boxes {
+    display: flex;
+    width: 100%;
+    gap: 20px;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    color: white;
+    margin-top: 30px;
+}
+
+.reason-boxes h3 {
+    font-size: 23px;
+    font-weight: 500;
+}
+
+.reason-boxes p {
+    margin-top: 15px;
+    font-size: 16px;
+    font-weight: normal;
+    opacity: 0.7;
+}
+
+.one-box,
+.two-box,
+.three-box,
+.four-box {
+    height: 280px;
+    width: 300px;
+    background: linear-gradient(to bottom right, #1B1B34, #23111E);
+    display: flex;
+    box-sizing: border-box;
+    position: relative;
+    flex-direction: column;
+    border-radius: 20px;
+    padding: 10px 20px;
+}
+
+.svg-one {
+    margin-top: 45px;
+    margin-left: 195px;
+}
+
+.svg-two {
+    margin-top: 30px;
+    margin-left: 195px;
+}
+
+.svg-three {
+    margin-top: 70px;
+    margin-left: 195px;
+}
+
+.svg-four {
+    margin-top: 10px;
+    margin-left: 195px;
+}
+
+.freq-ask-qns {
+    padding: 10px 8%;
+}
+
+.freq-ask-qns h2 {
+    color: white;
+    margin-top: 70px;
+    font-size: 22px;
+}
+
+.accordion {
+    margin: 40px auto;
+    width: 100%;
+    min-width: auto;
+}
+
+.accordion li {
+    list-style: none;
+    width: 100%;
+    padding: 5px;
+}
+
+.accordion li label {
+    display: flex;
+    align-items: center;
+    padding: 20px;
+    font-size: 18px;
+    font-weight: 500;
+    background: #303030;
+    margin-bottom: 2px;
+    cursor: pointer;
+    position: relative;
+}
+
+.accordion li label:hover {
+    background: #414040;
+}
+
+label::after {
+    content: '+';
+    font-size: 34px;
+    position: absolute;
+    right: 20px;
+    transition: transform 0.5s;
+}
+
+input[type=radio] {
+    display: none;
+}
+
+.accordion .condent {
+    background: #303030;
+    text-align: left;
+    padding: 0 20px;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.5s, padding 0.5s;
+}
+
+.accordion input[type="radio"]:checked+label+.condent {
+    max-height: 600px;
+    padding: 30px 20px;
+}
+
+.accordion input[type="radio"]:checked+label::after {
+    transform: rotate(135deg);
+}
+
+.down-email {
+    display: flex;
+    padding: 5px 8%;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    flex-direction: column;
+    margin-top: 60px;
+}
+
+.down-email .email-signup1 {
+    max-width: 800px;
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 20px;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.down-email .email-signup1 input {
+    border: 1px solid white;
+    outline: 0;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 4px;
+    padding: 8px 15px;
+    text-align: left;
+    background: transparent;
+    color: white;
+}
+
+.down-email .email-signup1 button {
+    background: #db0001;
+    border-radius: 5px;
+    margin-left: 10px;
+    border: 0;
+    outline: 0;
+    color: white;
+    font-weight: 600;
+    font-size: 20px;
+    cursor: pointer;
+    padding: 5px 5px;
+    transition: transform 1s;
+}
+
+.down-email p {
+    font-size: 1em;
+}
+
+.query p {
+    margin-top: 20px;
+    padding: 10px 8%;
+    color: white;
+    opacity: 80%;
+    font-size: 16px;
+}
+
+.query a {
+    color: white;
+    opacity: 0.6;
+}
+
+.footer-boxes a {
+    color: white;
+    opacity: 0.6;
+}
+
+.footer-boxes {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    padding:10px 8%;
+    width: 100%;
+    margin-top: 30px;
+    font-size: 13px;
+}
+
+.f-b1,
+.f-b2,
+.f-b3,
+.f-b4 {
+    border: none;
+    width: 300px;
+    height: 150px;
+    display: grid;
+    box-sizing: border-box;
+}
+
+.copyright {
+    padding-top: 100px;
+    padding-bottom: 200px;
+    padding-left: 8%;
+    /* padding: 200px 8%; */
+}
+
+.language-b1tn {
+    letter-spacing: 1px;
+    display: flex;
+    justify-content: space-around;
+    gap: 10px;
+    align-items: center;
+    background: transparent;
+    border-radius: 5px;
+    border: 1px solid white;
+    outline: 0;
+    color: white;
+    font-weight: 300;
+    font-size: 16px;
+    cursor: pointer;
+    padding: 5px 5px;
+}
+
+.copyright p {
+    color: white;
+    font-size: 1em;
+    margin-top: 20px;
+    opacity: 70%;
+}
+
+.captcha {
+    color: white;
+    margin-top: 20px;
+    opacity: 70%;
+}
+
+.captcha a {
+    font-size: 1em;
+    color: rgb(0, 183, 255);
+    font-weight: 700;
+}

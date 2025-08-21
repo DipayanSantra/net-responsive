@@ -1,0 +1,22 @@
+@media(max-width:700px){
+.header-content h1{
+    font-size: 48px;
+}    
+.one-box,
+.two-box,
+.three-box,
+.four-box{
+    width: 100%;
+}
+}
+@media(max-width:900px){
+.header-content h1{
+    font-size: 48px;
+}    
+.one-box,
+.two-box,
+.three-box,
+.four-box{
+    width: 100%;
+}
+}
